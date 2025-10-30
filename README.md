@@ -58,27 +58,23 @@ npm run dev
    ┣ main.jsx
    ┗ index.css
 
-🧮 How It Works
+## 🧮 How It Works
 
-The calculator dynamically updates display and expression states.
+- The calculator dynamically updates display and expression states.
+- Core math logic (addition, subtraction, multiplication, division, percentage, equals) handled in a singleperformOperation()function.
+- History is stored in React state and can be cleared or deleted individually.
 
-Core math logic (addition, subtraction, multiplication, division, percentage, equals) handled in a singleperformOperation()function.
+## ✨ Future Improvements
 
-History is stored in React state and can be cleared or deleted individually.
+- Add keyboard shortcuts
+- Add dark/light mode toggle
+- Add sound effects for button presses
 
-✨ Future Improvements
+## 📜 License
 
-Add keyboard shortcuts
+- This project is open-source under the MIT License.
 
-Add dark/light mode toggle
-
-Add sound effects for button presses
-
-📜 License
-
-This project is open-source under the MIT License.
-
-👨‍💻 Author
+## 👨‍💻 Author
 
 M. Anas
 💼 https://github.com/Anasmemon670
